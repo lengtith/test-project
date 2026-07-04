@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
+  "name": "Next.js App",
+  "description": "A high-performance Next.js full-stack application running with App Router",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
